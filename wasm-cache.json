@@ -1,9 +1,9 @@
 [
   {"url": "CatProject/Binaries/Wasm/UnrealGame-Wasm-Shipping.js", "size": 278091, "sha1": "c869cdf3aef4a441ce22af0026f32b30c3c627f1", "br": 55304},
   {"url": "CatProject/Binaries/Wasm/UnrealGame-Wasm-Shipping.wasm", "size": 146249014, "sha1": "1e0a6be7ad811000b7ae0799d6ebc0cadfd5dcb3", "br": 0, "code": "8fe585847ea29e5dd232f90aadee3ea4a1348e36", "parts": [{"url": "CatProject/Binaries/Wasm/UnrealGame-Wasm-Shipping.wasm.part0", "size": 47185920, "sha1": "8c142d2582784b3758c3afc64e2f5aaa8e96a61b"}, {"url": "CatProject/Binaries/Wasm/UnrealGame-Wasm-Shipping.wasm.part1", "size": 47185920, "sha1": "f28af778b123a35c3b0a548a96587afce9a89ce7"}, {"url": "CatProject/Binaries/Wasm/UnrealGame-Wasm-Shipping.wasm.part2", "size": 47185920, "sha1": "5107eca254c340c7a86daaf51f2bdc2f0215ff11"}, {"url": "CatProject/Binaries/Wasm/UnrealGame-Wasm-Shipping.wasm.part3", "size": 4691254, "sha1": "d6df6973275fd34d0a88b431a5b5dde3ccac2a07"}]},
-  {"url": "CatProject/Content/Paks/CatProject-Wasm.pak", "size": 9305199, "sha1": "07e6e9f6468917766205b985cda92718d421631e", "br": 0},
-  {"url": "CatProject/Content/Paks/CatProject-Wasm.ucas", "size": 100544496, "sha1": "b3d3ff3790762da2b6b90fded43a1aa2f57805ca", "br": 0},
-  {"url": "CatProject/Content/Paks/CatProject-Wasm.utoc", "size": 161127, "sha1": "5f5d12d57af3218bf31c3134634c6a4dff1595c9", "br": 77771},
+  {"url": "CatProject/Content/Paks/CatProject-Wasm.pak", "size": 9305195, "sha1": "bcf0928238cb7c654091565c3298955387f93f15", "br": 0},
+  {"url": "CatProject/Content/Paks/CatProject-Wasm.ucas", "size": 100548784, "sha1": "fa45bf083da4535cd177c41fb55a67f0eea80dfa", "br": 0},
+  {"url": "CatProject/Content/Paks/CatProject-Wasm.utoc", "size": 161139, "sha1": "6d274d9935bbadc506f0178e9d3d6c233ead466a", "br": 77580},
   {"url": "CatProject/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff", "br": 0},
   {"url": "CatProject/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313", "br": 0},
   {"url": "CatProject/Content/ShaderArchive-CatProject-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 1875256, "sha1": "da07803a7fe83daf782f6c4538b1485103a030c1", "br": 1006572, "tier": "deferred"},
@@ -13,5 +13,7 @@
   {"url": "Engine/Config/StagedBuild_CatProject.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471", "br": 0},
   {"url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72", "br": 100032},
   {"url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 844196, "sha1": "7b539e285516f22b429ef277550aebef3a268829", "br": 102232, "tier": "deferred"},
+  {"url": "shell/intro.js", "size": 3270, "sha1": "0eb04567b6216a4be4d054d988063c542f2e670c", "br": 1205},
+  {"url": "shell/intro.mp4", "size": 183312, "sha1": "3f012b97a75eb12da27bbd92db70545c76936453", "br": 0},
   {"url": "shell/tier-toggle.js", "size": 3285, "sha1": "d60b8ec5e7b61fd4c0dcf8945f33dfcd88ad5806", "br": 1281}
 ]

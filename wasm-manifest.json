@@ -1,7 +1,7 @@
 [
-  {"path": "/CatProject/Content/Paks/CatProject-Wasm.pak", "url": "CatProject/Content/Paks/CatProject-Wasm.pak", "size": 9305199, "sha1": "07e6e9f6468917766205b985cda92718d421631e"},
-  {"path": "/CatProject/Content/Paks/CatProject-Wasm.ucas", "url": "CatProject/Content/Paks/CatProject-Wasm.ucas", "size": 100544496, "sha1": "b3d3ff3790762da2b6b90fded43a1aa2f57805ca"},
-  {"path": "/CatProject/Content/Paks/CatProject-Wasm.utoc", "url": "CatProject/Content/Paks/CatProject-Wasm.utoc", "size": 161127, "sha1": "5f5d12d57af3218bf31c3134634c6a4dff1595c9"},
+  {"path": "/CatProject/Content/Paks/CatProject-Wasm.pak", "url": "CatProject/Content/Paks/CatProject-Wasm.pak", "size": 9305195, "sha1": "bcf0928238cb7c654091565c3298955387f93f15"},
+  {"path": "/CatProject/Content/Paks/CatProject-Wasm.ucas", "url": "CatProject/Content/Paks/CatProject-Wasm.ucas", "size": 100548784, "sha1": "fa45bf083da4535cd177c41fb55a67f0eea80dfa"},
+  {"path": "/CatProject/Content/Paks/CatProject-Wasm.utoc", "url": "CatProject/Content/Paks/CatProject-Wasm.utoc", "size": 161139, "sha1": "6d274d9935bbadc506f0178e9d3d6c233ead466a"},
   {"path": "/CatProject/Content/Paks/global.ucas", "url": "CatProject/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
   {"path": "/CatProject/Content/Paks/global.utoc", "url": "CatProject/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"},
   {"path": "/CatProject/Content/ShaderArchive-CatProject-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "CatProject/Content/ShaderArchive-CatProject-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 1875256, "sha1": "da07803a7fe83daf782f6c4538b1485103a030c1", "tier": "deferred"},
@@ -11,5 +11,7 @@
   {"path": "/Engine/Config/StagedBuild_CatProject.ini", "url": "Engine/Config/StagedBuild_CatProject.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
   {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"},
   {"path": "/Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 844196, "sha1": "7b539e285516f22b429ef277550aebef3a268829", "tier": "deferred"},
+  {"path": "/shell/intro.js", "url": "shell/intro.js", "size": 3270, "sha1": "0eb04567b6216a4be4d054d988063c542f2e670c"},
+  {"path": "/shell/intro.mp4", "url": "shell/intro.mp4", "size": 183312, "sha1": "3f012b97a75eb12da27bbd92db70545c76936453"},
   {"path": "/shell/tier-toggle.js", "url": "shell/tier-toggle.js", "size": 3285, "sha1": "d60b8ec5e7b61fd4c0dcf8945f33dfcd88ad5806"}
 ]

@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- The page of a staged Wasm game (one generic page). UAT stages it at the folder's root next to
      wasm-manifest.json and replaces CatProject with the project's name (the folder of its .js and .wasm, in
-     <Project>/Binaries/Wasm/) and Cat Pet with its title (WasmPlatform.Automation.cs).
+     <Project>/Binaries/Wasm/) and CatRoom with its title (WasmPlatform.Automation.cs).
      The cover: the game starts at once behind it (on an iPhone or iPad once the start gate opens, wasm-gate.js); the cover lists the start-up steps with a loading bar and lifts when the engine
      says the game is ready ('ue-ready', wasm-play.js). Sound starts on the first click or key (browsers allow audio only after
      a gesture). The ue-start meta set to "click" keeps the cover up after ready until the player clicks (that click is the
@@ -17,12 +17,12 @@
      first-visit GPU check picks a starting resolution), ue-native-build (an http or https link, a native build or a store
      page, offered on every card that says the game cannot run in this browser, on this GPU or on this device),
      ue-start-gate (auto|tap|focus|off: wasm-gate.js). -->
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><title>Cat Pet</title><meta name="ue-project" content="CatProject"><meta name="ue-game" content="UnrealGame"><link rel="icon" href="data:,">
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><title>CatRoom</title><meta name="ue-project" content="CatProject"><meta name="ue-game" content="UnrealGame"><link rel="icon" href="data:,">
 <!-- The name under a home-screen icon on iOS. Installing the game (a progressive web app: Add to Home Screen, Install in
      Chrome and Edge, then it opens without the browser's bars) is opt-in: with bInstallable UAT stages manifest.webmanifest
      (name, display mode, orientation, colours, icons, filled from the Install settings) and the icons, and adds the manifest
      link (rel manifest) and the home-screen icon iOS takes from the page (rel apple-touch-icon) after this tag -->
-<meta name="apple-mobile-web-app-title" content="Cat Pet">
+<meta name="apple-mobile-web-app-title" content="CatRoom">
 <!-- UE switches every load gets (wasm-loader.js puts them after ?args=). Threads: Chrome stops at about 76 Workers, so the
      task graph creates its workers on demand and oversubscribes by a quarter (at least one standby worker per queue, so a
      worker task that waits on another task cannot deadlock its queue; at most 4 more threads, inside the pthread pool);
@@ -124,7 +124,7 @@
 <meta name="ue-end-link" content="">
 <meta name="ue-end-link-text" content="">
 <!-- An intro shell: a script the project stages (Build/Wasm/Template) that registers with ue.shell; empty: none -->
-<meta name="ue-shell" content="shell/tier-toggle.js">
+<meta name="ue-shell" content="shell/intro.js">
 <!-- Error reports (Docs/CrashReporting.md): an https endpoint (empty: none), when to send (ask|always), the upload format (json,
      the default: one JSON POST; crc: CrashReportClient's compressed upload, which the engine's crash pipeline takes) and whether the engine's
      ensures are reported too (1, with consent always), whether an out-of-memory stop is reported (1; 0: never).
@@ -297,14 +297,14 @@ td:first-child{white-space:nowrap;color:var(--accent);width:1%}
 <meta name="ue-audio-thread-ios26" content="0">
 <meta name="ue-memory64" content="lowered">
 </head>
-<body><canvas id="canvas" tabindex="0" aria-label="Cat Pet"></canvas><div id="status"></div>
+<body><canvas id="canvas" tabindex="0" aria-label="CatRoom"></canvas><div id="status"></div>
 <div id="corner"><div id="hint" hidden><span id="hint-keys"></span><span class="sound" id="hint-sound" hidden data-i18n>Click or press a key for sound</span></div>
 <div id="toast" role="status" hidden><span id="toast-text"></span><button id="toast-close" type="button" aria-label="Dismiss">&times;</button></div></div>
 <div id="rotate" role="alert"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M21 9a9 9 0 0 1-3 7M18 16v-3.5M18 16h3.5"/></svg><span data-i18n>Turn your phone sideways to play</span></div>
 <div id="cover" role="dialog" aria-modal="true" aria-labelledby="cover-title" aria-busy="true">
   <div id="shell"></div>
   <div id="art">
-    <div class="title"><h1 id="cover-title">Cat Pet</h1>
+    <div class="title"><h1 id="cover-title">CatRoom</h1>
       <div id="loader"><div class="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressbar"><div id="bar"></div></div><div id="progress-text" role="status" aria-live="polite" data-i18n>Starting...</div></div>
       <div id="notice" hidden></div></div></div>
   <ol id="steps" aria-label="Start-up steps"></ol>
